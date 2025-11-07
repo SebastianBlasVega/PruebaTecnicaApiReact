@@ -1,0 +1,4 @@
+spring.application.name=api_contact
+spring.datasource.url=jdbc:mysql://localhost:3306/api_contacto
+spring.datasource.username=${DB_USER}
+spring.datasource.password=${DB_PASSWORD}
